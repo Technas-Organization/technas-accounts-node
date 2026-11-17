@@ -1,0 +1,19 @@
+{
+  "name": "@technas/accounts",
+  "version": "0.1.0",
+  "description": "Technas Accounts: resolve, read and manage your app's users from any JavaScript server. The thin package for accounts only; `technas` bundles every product.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" }
+  },
+  "files": ["src", "contract", "README.md", "README.fr.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18.17" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "keywords": ["technas", "accounts", "users", "sign-in", "whatsapp", "openid connect"],
+  "repository": { "type": "git", "url": "git+https://github.com/Technas-Organization/technas-accounts-node.git" },
+  "homepage": "https://github.com/Technas-Organization/technas-accounts-node#readme"
+}
