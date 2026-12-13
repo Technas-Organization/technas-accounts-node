@@ -5,7 +5,9 @@ e-mail, check the access token a user presents, read users, give roles, disable 
 Same secret as Technas Pay. [Lire en français](README.fr.md).
 
 This is the **thin package for accounts only**. Want every Technas product in one install? Use
-[`technas`](https://github.com/Technas-Organization/technas-node), which bundles this package and the payment one behind one client.
+[`technas`](https://github.com/Technas-Organization/technas-node), which puts this package,
+payments, WhatsApp flows, AI and voice behind one client. What people build with it:
+[technas.fr/sdk](https://technas.fr/sdk).
 
 ## Install
 

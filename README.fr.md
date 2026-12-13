@@ -5,8 +5,9 @@ numéro ou d'un e-mail, vérifier le jeton qu'un utilisateur présente, lire les
 rôles, désactiver un compte. Le même secret que Technas Pay. [Read in English](README.md).
 
 C'est le **paquet mince, pour les comptes seuls**. Vous voulez tous les produits Technas en une
-installation ? Prenez [`technas`](https://github.com/Technas-Organization/technas-node), qui réunit ce paquet et celui des
-paiements derrière un seul client.
+installation ? Prenez [`technas`](https://github.com/Technas-Organization/technas-node), qui réunit ce paquet,
+les paiements, les parcours WhatsApp, l'IA et la voix derrière un seul client. Ce qu'on construit avec :
+[technas.fr/sdk](https://technas.fr/sdk).
 
 ## Installer
 
