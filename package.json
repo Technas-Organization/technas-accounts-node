@@ -9,7 +9,7 @@
   "exports": {
     ".": { "types": "./src/index.d.ts", "default": "./src/index.js" }
   },
-  "files": ["src", "contract", "README.md", "README.fr.md", "LICENSE"],
+  "files": ["src", "contract", "README.md", "README.fr.md", "AGENTS.md", "llms.txt", "LICENSE"],
   "sideEffects": false,
   "engines": { "node": ">=18.17" },
   "scripts": { "test": "node --test test/*.test.mjs" },
